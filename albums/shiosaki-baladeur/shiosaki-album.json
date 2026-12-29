@@ -1,0 +1,320 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "shiosaki-baladeur",
+  "title": "Shiosaki Baladeur",
+  "emoji": "📼",
+  "artist": "Minato Sound Harbor Artists",
+  "description": "10 cozy coastal cassette & city-pop tracks from Shiosaki Harbor's Minato Sound",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_03_miki_last_ferry_north.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "cassette",
+    "citypop",
+    "harbor",
+    "shiosaki",
+    "piano"
+  ],
+  "trackCount": 10,
+  "tracks": [
+    {
+      "id": "track_03_miki_last_ferry_north",
+      "title": "Miki Arai — Last Ferry North",
+      "titleNative": "",
+      "artist": "Miki Arai",
+      "album": "Shiosaki Baladeur",
+      "bpm": 88.0,
+      "key": "F major",
+      "duration": 191.12,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_03_miki_last_ferry_north.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_03_miki_last_ferry_north.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_03_miki_last_ferry_north.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 56,
+        "twoHand": 58,
+        "speed": 71,
+        "expression": 75
+      },
+      "noteCounts": {
+        "1": 224,
+        "2": 326,
+        "3": 604,
+        "4": 973,
+        "5": 1103
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_10_watashi_stage_audition",
+      "title": "Watashi Stage Audition",
+      "titleNative": "",
+      "artist": "Watashi no Bando",
+      "album": "Shiosaki Baladeur",
+      "bpm": 104.0,
+      "key": "Eb major",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_10_watashi_stage_audition.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_10_watashi_stage_audition.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_10_watashi_stage_audition.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 51,
+        "twoHand": 55,
+        "speed": 87,
+        "expression": 78
+      },
+      "noteCounts": {
+        "1": 273,
+        "2": 420,
+        "3": 863,
+        "4": 1220,
+        "5": 1407
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_06_truck_attendre_et_esperer",
+      "title": "Attendre et Espérer",
+      "titleNative": "",
+      "artist": "Shiosaki Baladeur",
+      "album": "Shiosaki Baladeur",
+      "bpm": 94.0,
+      "key": "C minor",
+      "duration": 185.53,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_06_truck_attendre_et_esperer.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_06_truck_attendre_et_esperer.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_06_truck_attendre_et_esperer.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 63,
+        "twoHand": 66,
+        "speed": 70,
+        "expression": 83
+      },
+      "noteCounts": {
+        "1": 191,
+        "2": 291,
+        "3": 488,
+        "4": 859,
+        "5": 991
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_04_renji_concrete_winter",
+      "title": "Renji Kudo — Concrete & Winter",
+      "titleNative": "",
+      "artist": "Renji Kudo",
+      "album": "Shiosaki Baladeur",
+      "bpm": 102.0,
+      "key": "E minor",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_04_renji_concrete_winter.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_04_renji_concrete_winter.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_04_renji_concrete_winter.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 59,
+        "twoHand": 63,
+        "speed": 80,
+        "expression": 71
+      },
+      "noteCounts": {
+        "1": 303,
+        "2": 416,
+        "3": 745,
+        "4": 1282,
+        "5": 1415
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_08_dogpound_mon_ami",
+      "title": "Mon Ami (Harbor Edit)",
+      "titleNative": "",
+      "artist": "Shiosaki Baladeur",
+      "album": "Shiosaki Baladeur",
+      "bpm": 100.0,
+      "key": "G major",
+      "duration": 200.46,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_08_dogpound_mon_ami.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_08_dogpound_mon_ami.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_08_dogpound_mon_ami.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 60,
+        "twoHand": 62,
+        "speed": 81,
+        "expression": 82
+      },
+      "noteCounts": {
+        "1": 238,
+        "2": 372,
+        "3": 658,
+        "4": 1076,
+        "5": 1258
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_01_haruka_salt_on_the_rail",
+      "title": "Haruka Sano — Salt on the Rail",
+      "titleNative": "",
+      "artist": "Haruka Sano",
+      "album": "Shiosaki Baladeur",
+      "bpm": 96.0,
+      "key": "D major",
+      "duration": 216.62,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_01_haruka_salt_on_the_rail.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_01_haruka_salt_on_the_rail.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_01_haruka_salt_on_the_rail.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 61,
+        "twoHand": 64,
+        "speed": 79,
+        "expression": 61
+      },
+      "noteCounts": {
+        "1": 326,
+        "2": 410,
+        "3": 723,
+        "4": 1275,
+        "5": 1383
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_02_breakwater_night_shift",
+      "title": "The Breakwater Boys — Night Shift",
+      "titleNative": "",
+      "artist": "The Breakwater Boys",
+      "album": "Shiosaki Baladeur",
+      "bpm": 108.0,
+      "key": "A minor",
+      "duration": 333.58,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_02_breakwater_night_shift.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_02_breakwater_night_shift.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_02_breakwater_night_shift.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 87,
+        "expression": 81
+      },
+      "noteCounts": {
+        "1": 407,
+        "2": 604,
+        "3": 1122,
+        "4": 1794,
+        "5": 2027
+      },
+      "starCost": 12,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_09_el_apagon",
+      "title": "El Apagón (Baladeur Mix)",
+      "titleNative": "",
+      "artist": "Shiosaki Baladeur",
+      "album": "Shiosaki Baladeur",
+      "bpm": 112.0,
+      "key": "D minor",
+      "duration": 237.77,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_09_el_apagon.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_09_el_apagon.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_09_el_apagon.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 98,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 378,
+        "2": 532,
+        "3": 1000,
+        "4": 1659,
+        "5": 1795
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_05_dawg_arena_crown",
+      "title": "DAWG — Arena Crown",
+      "titleNative": "",
+      "artist": "Shiosaki Baladeur",
+      "album": "Shiosaki Baladeur",
+      "bpm": 122.0,
+      "key": "G minor",
+      "duration": 171.29,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_05_dawg_arena_crown.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_05_dawg_arena_crown.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_05_dawg_arena_crown.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 61,
+        "twoHand": 60,
+        "speed": 98,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 216,
+        "2": 383,
+        "3": 648,
+        "4": 1011,
+        "5": 1287
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    },
+    {
+      "id": "track_07_anime_siege_kimi",
+      "title": "Kimi no Hikari (Siege Theme)",
+      "titleNative": "",
+      "artist": "Shiosaki Baladeur",
+      "album": "Shiosaki Baladeur",
+      "bpm": 128.0,
+      "key": "D major",
+      "duration": 187.69,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/track_07_anime_siege_kimi.m4a",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/track_07_anime_siege_kimi.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_07_anime_siege_kimi.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 62,
+        "twoHand": 64,
+        "speed": 98,
+        "expression": 83
+      },
+      "noteCounts": {
+        "1": 216,
+        "2": 390,
+        "3": 663,
+        "4": 1067,
+        "5": 1307
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    }
+  ]
+}

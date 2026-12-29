@@ -1,0 +1,260 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "christmas-classics",
+  "title": "Christmas Classics",
+  "emoji": "🎄",
+  "artist": "Shiosaki Holiday Ensemble",
+  "description": "8 famous public-domain holiday classics with Yamaha C5 piano & 5-tier LUMI charts",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-jingle-bells.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "christmas",
+    "holiday",
+    "piano",
+    "classic",
+    "beginner"
+  ],
+  "trackCount": 8,
+  "tracks": [
+    {
+      "id": "xmas-jingle-bells",
+      "title": "Jingle Bells",
+      "titleNative": "Traditional Holiday Classic",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 116,
+      "key": "C major",
+      "duration": 70.34,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-jingle-bells.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-jingle-bells.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-jingle-bells.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-jingle-bells.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 75,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 54,
+        "2": 130,
+        "3": 162,
+        "4": 194,
+        "5": 194
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-silent-night",
+      "title": "Silent Night",
+      "titleNative": "Stille Nacht · Peaceful Waltz",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 78,
+      "key": "C major",
+      "duration": 115.38,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-silent-night.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-silent-night.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-silent-night.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-silent-night.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 50,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 74,
+        "2": 118,
+        "3": 144,
+        "4": 170,
+        "5": 170
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-we-wish-you-a-merry-christmas",
+      "title": "We Wish You a Merry Christmas",
+      "titleNative": "Festive Carol · G Major",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 120,
+      "key": "G major",
+      "duration": 53.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-we-wish-you-a-merry-christmas.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-we-wish-you-a-merry-christmas.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-we-wish-you-a-merry-christmas.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-we-wish-you-a-merry-christmas.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 78,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 38,
+        "2": 138,
+        "3": 172,
+        "4": 206,
+        "5": 206
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-o-holy-night",
+      "title": "O Holy Night",
+      "titleNative": "Minuit, Chrétiens · Grand Recital",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 72,
+      "key": "C major",
+      "duration": 111.67,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-o-holy-night.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-o-holy-night.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-o-holy-night.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-o-holy-night.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 46,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 62,
+        "2": 124,
+        "3": 148,
+        "4": 172,
+        "5": 172
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-deck-the-halls",
+      "title": "Deck the Halls",
+      "titleNative": "Welsh Yuletide Dance · F Major",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 112,
+      "key": "F major",
+      "duration": 70.71,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-deck-the-halls.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-deck-the-halls.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-deck-the-halls.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-deck-the-halls.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 72,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 62,
+        "2": 166,
+        "3": 200,
+        "4": 234,
+        "5": 234
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-joy-to-the-world",
+      "title": "Joy to the World",
+      "titleNative": "Handel Carol · D Major",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 110,
+      "key": "D major",
+      "duration": 45.82,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-joy-to-the-world.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-joy-to-the-world.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-joy-to-the-world.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-joy-to-the-world.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 71,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 36,
+        "2": 114,
+        "3": 140,
+        "4": 166,
+        "5": 166
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-o-come-all-ye-faithful",
+      "title": "O Come, All Ye Faithful",
+      "titleNative": "Adeste Fideles · G Major",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 98,
+      "key": "G major",
+      "duration": 90.61,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-o-come-all-ye-faithful.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-o-come-all-ye-faithful.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-o-come-all-ye-faithful.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-o-come-all-ye-faithful.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 63,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 70,
+        "2": 134,
+        "3": 166,
+        "4": 198,
+        "5": 198
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "xmas-auld-lang-syne",
+      "title": "Auld Lang Syne",
+      "titleNative": "New Year's Eve Classic · F Major",
+      "artist": "Shiosaki Holiday Ensemble",
+      "album": "Christmas Classics",
+      "bpm": 86,
+      "key": "F major",
+      "duration": 96.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/xmas-auld-lang-syne.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/xmas-auld-lang-syne.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/xmas-auld-lang-syne.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-auld-lang-syne.jpg",
+      "radar": {
+        "melody": 78,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 55,
+        "expression": 84
+      },
+      "noteCounts": {
+        "1": 64,
+        "2": 146,
+        "3": 178,
+        "4": 210,
+        "5": 210
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    }
+  ]
+}

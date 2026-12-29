@@ -1,0 +1,200 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "english-and-other",
+  "title": "English and other",
+  "emoji": "🎹",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "6 reflective cross-language songs with synced lyrics and 5-tier piano arrangements",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-lost.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "english",
+    "indie",
+    "ballad",
+    "piano",
+    "lyrics"
+  ],
+  "trackCount": 6,
+  "tracks": [
+    {
+      "id": "en-lost",
+      "title": "Lost",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "English and other",
+      "bpm": 86.13,
+      "key": "F# minor",
+      "duration": 207.8,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/en-lost.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/en-lost.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/en-lost.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-lost.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 59,
+        "twoHand": 61,
+        "speed": 69,
+        "expression": 87
+      },
+      "noteCounts": {
+        "1": 215,
+        "2": 357,
+        "3": 633,
+        "4": 986,
+        "5": 1203
+      },
+      "starCost": 6,
+      "isOperaBoss": false
+    },
+    {
+      "id": "en-corners-of-memory",
+      "title": "Corners of memory",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "English and other",
+      "bpm": 132.51,
+      "key": "F minor",
+      "duration": 188.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/en-corners-of-memory.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/en-corners-of-memory.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/en-corners-of-memory.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-corners-of-memory.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 52,
+        "twoHand": 56,
+        "speed": 98,
+        "expression": 90
+      },
+      "noteCounts": {
+        "1": 258,
+        "2": 435,
+        "3": 881,
+        "4": 1231,
+        "5": 1487
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "en-time-v2",
+      "title": "Time - Part II",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "English and other",
+      "bpm": 139.67,
+      "key": "F minor",
+      "duration": 207.64,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/en-time-v2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/en-time-v2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/en-time-v2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-time-v2.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 53,
+        "twoHand": 56,
+        "speed": 98,
+        "expression": 75
+      },
+      "noteCounts": {
+        "1": 333,
+        "2": 480,
+        "3": 929,
+        "4": 1445,
+        "5": 1627
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    },
+    {
+      "id": "en-conflict",
+      "title": "Conflict",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "English and other",
+      "bpm": 107.67,
+      "key": "D major",
+      "duration": 150.63,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/en-conflict.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/en-conflict.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/en-conflict.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-conflict.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 64,
+        "twoHand": 67,
+        "speed": 87,
+        "expression": 78
+      },
+      "noteCounts": {
+        "1": 193,
+        "2": 305,
+        "3": 511,
+        "4": 920,
+        "5": 1033
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "en-veiled-charities",
+      "title": "Veiled Charities",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "English and other",
+      "bpm": 152.0,
+      "key": "Eb major",
+      "duration": 172.22,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/en-veiled-charities.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/en-veiled-charities.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/en-veiled-charities.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-veiled-charities.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 58,
+        "twoHand": 62,
+        "speed": 98,
+        "expression": 75
+      },
+      "noteCounts": {
+        "1": 334,
+        "2": 477,
+        "3": 867,
+        "4": 1483,
+        "5": 1627
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "en-time-v1",
+      "title": "Time - Part I",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "English and other",
+      "bpm": 136.0,
+      "key": "D minor",
+      "duration": 171.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/en-time-v1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/en-time-v1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/en-time-v1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-time-v1.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 65,
+        "twoHand": 64,
+        "speed": 98,
+        "expression": 82
+      },
+      "noteCounts": {
+        "1": 247,
+        "2": 428,
+        "3": 699,
+        "4": 1134,
+        "5": 1436
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    }
+  ]
+}

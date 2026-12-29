@@ -1,0 +1,470 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "salsa",
+  "title": "Salsa",
+  "emoji": "🎺",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "15 vibrant Spanish salsa & neighborhood stories with synced Spanish & English lyrics",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "salsa",
+    "spanish",
+    "latin",
+    "rhythm",
+    "piano"
+  ],
+  "trackCount": 15,
+  "tracks": [
+    {
+      "id": "salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered",
+      "title": "El Caramelo de la Esquina - Mas que un Dulce (mastered)",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 95.7,
+      "key": "F minor",
+      "duration": 346.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 80,
+        "expression": 60
+      },
+      "noteCounts": {
+        "1": 375,
+        "2": 623,
+        "3": 1212,
+        "4": 1974,
+        "5": 2125
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-pelea-por-el-pan-a-ver-quien-llega-primero",
+      "title": "La Pelea por el Pan - A Ver Quien Llega Primero!",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 92.29,
+      "key": "C major",
+      "duration": 212.04,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-pelea-por-el-pan-a-ver-quien-llega-primero.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-pelea-por-el-pan-a-ver-quien-llega-primero.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-pelea-por-el-pan-a-ver-quien-llega-primero.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-pelea-por-el-pan-a-ver-quien-llega-primero.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 58,
+        "twoHand": 61,
+        "speed": 76,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 265,
+        "2": 386,
+        "3": 708,
+        "4": 1190,
+        "5": 1309
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-el-sueno-del-muchacho-se-quedara-o-se-ira",
+      "title": "El Sueno del Muchacho - Se Quedara o Se Ira",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 93.96,
+      "key": "F major",
+      "duration": 196.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-sueno-del-muchacho-se-quedara-o-se-ira.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-sueno-del-muchacho-se-quedara-o-se-ira.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-sueno-del-muchacho-se-quedara-o-se-ira.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-sueno-del-muchacho-se-quedara-o-se-ira.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 79,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 254,
+        "2": 364,
+        "3": 689,
+        "4": 1101,
+        "5": 1201
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-fiesta-de-quince-de-mi-prima-todo-un-espectaculo",
+      "title": "La Fiesta de Quince de Mi Prima - Todo Un Espectaculo!",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 95.7,
+      "key": "C major",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-fiesta-de-quince-de-mi-prima-todo-un-espectaculo.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-fiesta-de-quince-de-mi-prima-todo-un-espectaculo.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-fiesta-de-quince-de-mi-prima-todo-un-espectaculo.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-fiesta-de-quince-de-mi-prima-todo-un-espectaculo.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 52,
+        "twoHand": 56,
+        "speed": 85,
+        "expression": 64
+      },
+      "noteCounts": {
+        "1": 322,
+        "2": 465,
+        "3": 964,
+        "4": 1438,
+        "5": 1553
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-el-companero-de-trabajo",
+      "title": "El Companero de Trabajo",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 101.33,
+      "key": "C minor",
+      "duration": 219.68,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-companero-de-trabajo.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-companero-de-trabajo.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-companero-de-trabajo.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-companero-de-trabajo.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 52,
+        "twoHand": 55,
+        "speed": 86,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 285,
+        "2": 408,
+        "3": 807,
+        "4": 1179,
+        "5": 1373
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-prima-1",
+      "title": "la prima 1",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 95.7,
+      "key": "F minor",
+      "duration": 225.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-prima-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-prima-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-prima-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-prima-1.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 83,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 306,
+        "2": 434,
+        "3": 859,
+        "4": 1357,
+        "5": 1454
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-el-caramelo-de-la-esquina-mas-que-un-dulce",
+      "title": "El Caramelo de la Esquina - Mas que un Dulce!",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 95.7,
+      "key": "F minor",
+      "duration": 254.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 57,
+        "twoHand": 60,
+        "speed": 80,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 275,
+        "2": 474,
+        "3": 880,
+        "4": 1428,
+        "5": 1593
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-el-primo-de-la-playa-que-nos-oculta",
+      "title": "El Primo de la Playa - Que Nos Oculta",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 99.38,
+      "key": "C minor",
+      "duration": 195.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-primo-de-la-playa-que-nos-oculta.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-primo-de-la-playa-que-nos-oculta.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-primo-de-la-playa-que-nos-oculta.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-primo-de-la-playa-que-nos-oculta.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 57,
+        "speed": 86,
+        "expression": 61
+      },
+      "noteCounts": {
+        "1": 289,
+        "2": 381,
+        "3": 745,
+        "4": 1197,
+        "5": 1291
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-el-apagon-en-la-esquina-la-noche-sin-luz",
+      "title": "El Apagon en la Esquina - La Noche Sin Luz!",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 95.7,
+      "key": "C minor",
+      "duration": 237.76,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-apagon-en-la-esquina-la-noche-sin-luz.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-apagon-en-la-esquina-la-noche-sin-luz.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-apagon-en-la-esquina-la-noche-sin-luz.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-apagon-en-la-esquina-la-noche-sin-luz.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 59,
+        "twoHand": 63,
+        "speed": 79,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 334,
+        "2": 454,
+        "3": 805,
+        "4": 1439,
+        "5": 1542
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-fiesta-del-agua-agua-zero",
+      "title": "La Fiesta del Agua Agua Zero",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 101.33,
+      "key": "E minor",
+      "duration": 151.64,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-fiesta-del-agua-agua-zero.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-fiesta-del-agua-agua-zero.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-fiesta-del-agua-agua-zero.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-fiesta-del-agua-agua-zero.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 53,
+        "twoHand": 56,
+        "speed": 89,
+        "expression": 66
+      },
+      "noteCounts": {
+        "1": 225,
+        "2": 297,
+        "3": 611,
+        "4": 930,
+        "5": 998
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-prima-official",
+      "title": "La Prima (official)",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 95.7,
+      "key": "F minor",
+      "duration": 225.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-prima-official.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-prima-official.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-prima-official.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-prima-official.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 62,
+        "twoHand": 65,
+        "speed": 78,
+        "expression": 66
+      },
+      "noteCounts": {
+        "1": 301,
+        "2": 432,
+        "3": 736,
+        "4": 1355,
+        "5": 1454
+      },
+      "starCost": 12,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-bici-de-mi-hermano",
+      "title": "La bici de mi hermano",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 103.36,
+      "key": "C minor",
+      "duration": 225.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-bici-de-mi-hermano.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-bici-de-mi-hermano.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-bici-de-mi-hermano.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-bici-de-mi-hermano.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 91,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 314,
+        "2": 462,
+        "3": 912,
+        "4": 1461,
+        "5": 1567
+      },
+      "starCost": 12,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-gasolina-que-no-llega-paciencia-y-espera",
+      "title": "La Gasolina que No Llega - Paciencia y Espera!",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 105.47,
+      "key": "C major",
+      "duration": 218.44,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-gasolina-que-no-llega-paciencia-y-espera.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-gasolina-que-no-llega-paciencia-y-espera.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-gasolina-que-no-llega-paciencia-y-espera.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-gasolina-que-no-llega-paciencia-y-espera.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 55,
+        "twoHand": 59,
+        "speed": 92,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 315,
+        "2": 454,
+        "3": 883,
+        "4": 1406,
+        "5": 1516
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-el-mecanico-del-amor-la-chispa-que-todo-el-barrio-quiere",
+      "title": "El Mecanico del Amor - La chispa que todo el barrio quiere!",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 105.47,
+      "key": "C minor",
+      "duration": 359.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-el-mecanico-del-amor-la-chispa-que-todo-el-barrio-quiere.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-el-mecanico-del-amor-la-chispa-que-todo-el-barrio-quiere.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-el-mecanico-del-amor-la-chispa-que-todo-el-barrio-quiere.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-mecanico-del-amor-la-chispa-que-todo-el-barrio-quiere.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 57,
+        "twoHand": 61,
+        "speed": 91,
+        "expression": 63
+      },
+      "noteCounts": {
+        "1": 530,
+        "2": 757,
+        "3": 1400,
+        "4": 2354,
+        "5": 2522
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "salsa-la-inquilina-misteriosa-que-oculta-en-la-noche",
+      "title": "La Inquilina Misteriosa - Que Oculta en la Noche",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Salsa",
+      "bpm": 120.19,
+      "key": "C minor",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/salsa-la-inquilina-misteriosa-que-oculta-en-la-noche.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/salsa-la-inquilina-misteriosa-que-oculta-en-la-noche.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/salsa-la-inquilina-misteriosa-que-oculta-en-la-noche.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-la-inquilina-misteriosa-que-oculta-en-la-noche.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 98,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 415,
+        "2": 567,
+        "3": 1115,
+        "4": 1785,
+        "5": 1917
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    }
+  ]
+}

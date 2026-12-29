@@ -1,0 +1,170 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "yiddish",
+  "title": "Yiddish",
+  "emoji": "🕯️",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "5 soulful Yiddish songs with synced Yiddish, transliteration & English translations",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-to-walk-without-a-soul.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "yiddish",
+    "folk",
+    "soul",
+    "lyrics",
+    "piano"
+  ],
+  "trackCount": 5,
+  "tracks": [
+    {
+      "id": "yi-to-walk-without-a-soul",
+      "title": "To Walk Without a Soul",
+      "titleNative": "צו גייען אָן א נשמה",
+      "artist": "Shiosaki Song Library",
+      "album": "Yiddish",
+      "bpm": 99.38,
+      "key": "F# major",
+      "duration": 197.12,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/yi-to-walk-without-a-soul.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/yi-to-walk-without-a-soul.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/yi-to-walk-without-a-soul.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-to-walk-without-a-soul.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 60,
+        "twoHand": 63,
+        "speed": 80,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 252,
+        "2": 372,
+        "3": 649,
+        "4": 1113,
+        "5": 1264
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "yi-between-body-and-soul",
+      "title": "Between Body and Soul",
+      "titleNative": "צווישן קערפּער און נשמה",
+      "artist": "Shiosaki Song Library",
+      "album": "Yiddish",
+      "bpm": 109.96,
+      "key": "C minor",
+      "duration": 119.36,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/yi-between-body-and-soul.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/yi-between-body-and-soul.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/yi-between-body-and-soul.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-between-body-and-soul.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 50,
+        "twoHand": 54,
+        "speed": 95,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 162,
+        "2": 223,
+        "3": 480,
+        "4": 691,
+        "5": 758
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "yi-tsvishn-vekn-un-kholom-between-waking-and-dreaming",
+      "title": "Tsvishn Vekn Un Kholom Between Waking and Dreaming",
+      "titleNative": "צווישן וועקן און חלום",
+      "artist": "Shiosaki Song Library",
+      "album": "Yiddish",
+      "bpm": 101.33,
+      "key": "A major",
+      "duration": 189.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/yi-tsvishn-vekn-un-kholom-between-waking-and-dreaming.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/yi-tsvishn-vekn-un-kholom-between-waking-and-dreaming.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/yi-tsvishn-vekn-un-kholom-between-waking-and-dreaming.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-tsvishn-vekn-un-kholom-between-waking-and-dreaming.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 58,
+        "twoHand": 61,
+        "speed": 85,
+        "expression": 74
+      },
+      "noteCounts": {
+        "1": 250,
+        "2": 356,
+        "3": 678,
+        "4": 1126,
+        "5": 1210
+      },
+      "starCost": 12,
+      "isOperaBoss": false
+    },
+    {
+      "id": "yi-to-become-a-new-man-1",
+      "title": "To Become a New Man",
+      "titleNative": "צו ווערן אַ נײַער מענטש",
+      "artist": "Shiosaki Song Library",
+      "album": "Yiddish",
+      "bpm": 103.36,
+      "key": "C major",
+      "duration": 102.96,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/yi-to-become-a-new-man-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/yi-to-become-a-new-man-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/yi-to-become-a-new-man-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-to-become-a-new-man-1.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 63,
+        "twoHand": 66,
+        "speed": 83,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 105,
+        "2": 197,
+        "3": 335,
+        "4": 553,
+        "5": 670
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    },
+    {
+      "id": "yi-between-rubble-and-faith",
+      "title": "Between Rubble and Faith",
+      "titleNative": "צווישן גראבלעכן און גלויבן",
+      "artist": "Shiosaki Song Library",
+      "album": "Yiddish",
+      "bpm": 107.67,
+      "key": "D minor",
+      "duration": 176.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/yi-between-rubble-and-faith.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/yi-between-rubble-and-faith.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/yi-between-rubble-and-faith.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-between-rubble-and-faith.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 62,
+        "twoHand": 65,
+        "speed": 85,
+        "expression": 70
+      },
+      "noteCounts": {
+        "1": 198,
+        "2": 328,
+        "3": 559,
+        "4": 984,
+        "5": 1113
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    }
+  ]
+}

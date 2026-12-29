@@ -1,0 +1,470 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "chinese",
+  "title": "Chinese",
+  "emoji": "🏮",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "15 Mandarin songs with synced Hanzi, Pinyin & English lyrics and Song-Chords LUMI tabs",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-my-leftover-woman.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "chinese",
+    "mandarin",
+    "cpop",
+    "lyrics",
+    "piano"
+  ],
+  "trackCount": 15,
+  "tracks": [
+    {
+      "id": "zh-my-leftover-woman",
+      "title": "My leftover woman",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 60.09,
+      "key": "G major",
+      "duration": 227.43,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-my-leftover-woman.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-my-leftover-woman.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-my-leftover-woman.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-my-leftover-woman.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 64,
+        "twoHand": 69,
+        "speed": 48,
+        "expression": 76
+      },
+      "noteCounts": {
+        "1": 123,
+        "2": 283,
+        "3": 393,
+        "4": 496,
+        "5": 713
+      },
+      "starCost": 3,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-gudu-shi-wo-de-pengyou-loneliness-is-my-friend-remastered-v2",
+      "title": "Gudu shi wo de pengyou - Loneliness is My Friend",
+      "titleNative": "孤独是我的朋友",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 68.91,
+      "key": "C major",
+      "duration": 116.8,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-gudu-shi-wo-de-pengyou-loneliness-is-my-friend-remastered-v2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-gudu-shi-wo-de-pengyou-loneliness-is-my-friend-remastered-v2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-gudu-shi-wo-de-pengyou-loneliness-is-my-friend-remastered-v2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-gudu-shi-wo-de-pengyou-loneliness-is-my-friend-remastered-v2.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 62,
+        "twoHand": 68,
+        "speed": 50,
+        "expression": 75
+      },
+      "noteCounts": {
+        "1": 78,
+        "2": 165,
+        "3": 185,
+        "4": 235,
+        "5": 341
+      },
+      "starCost": 3,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-loser-occult-version",
+      "title": "Loser (Occult Version)",
+      "titleNative": "失败者",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 90.67,
+      "key": "E minor",
+      "duration": 121.83,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-loser-occult-version.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-loser-occult-version.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-loser-occult-version.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-loser-occult-version.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 70,
+        "expression": 73
+      },
+      "noteCounts": {
+        "1": 106,
+        "2": 225,
+        "3": 261,
+        "4": 335,
+        "5": 482
+      },
+      "starCost": 4,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-meng-zhong-jia-ren-the-woman-in-my-dreams",
+      "title": "Meng Zhong Jia Ren - The Woman in My Dreams",
+      "titleNative": "梦中佳人",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 79.51,
+      "key": "F minor",
+      "duration": 190.63,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-meng-zhong-jia-ren-the-woman-in-my-dreams.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-meng-zhong-jia-ren-the-woman-in-my-dreams.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-meng-zhong-jia-ren-the-woman-in-my-dreams.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-meng-zhong-jia-ren-the-woman-in-my-dreams.jpg",
+      "radar": {
+        "melody": 98,
+        "chords": 63,
+        "twoHand": 73,
+        "speed": 64,
+        "expression": 73
+      },
+      "noteCounts": {
+        "1": 138,
+        "2": 310,
+        "3": 361,
+        "4": 451,
+        "5": 668
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-wo-de-beijing-chulian-my-first-love-in-beijing",
+      "title": "Wo de Beijing Chulian - My First Love in Beijing",
+      "titleNative": "我的北京初恋",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 93.96,
+      "key": "B major",
+      "duration": 186.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-wo-de-beijing-chulian-my-first-love-in-beijing.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-wo-de-beijing-chulian-my-first-love-in-beijing.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-wo-de-beijing-chulian-my-first-love-in-beijing.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-wo-de-beijing-chulian-my-first-love-in-beijing.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 66,
+        "twoHand": 77,
+        "speed": 76,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 158,
+        "2": 360,
+        "3": 385,
+        "4": 454,
+        "5": 612
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-sorrow-is-my-shadow-v1",
+      "title": "Sorrow is My Shadow",
+      "titleNative": "悲伤是我的影子",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 92.28,
+      "key": "G major",
+      "duration": 237.82,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-sorrow-is-my-shadow-v1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-sorrow-is-my-shadow-v1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-sorrow-is-my-shadow-v1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-sorrow-is-my-shadow-v1.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 65,
+        "twoHand": 74,
+        "speed": 70,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 196,
+        "2": 450,
+        "3": 421,
+        "4": 563,
+        "5": 799
+      },
+      "starCost": 6,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-ni-shi-shui-who-are-you",
+      "title": "Ni Shi Shui (Who Are You)",
+      "titleNative": "你是谁",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 101.33,
+      "key": "F# minor",
+      "duration": 117.82,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-ni-shi-shui-who-are-you.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-ni-shi-shui-who-are-you.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-ni-shi-shui-who-are-you.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-ni-shi-shui-who-are-you.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 66,
+        "twoHand": 71,
+        "speed": 83,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 112,
+        "2": 240,
+        "3": 250,
+        "4": 338,
+        "5": 475
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-boss-woman-v1",
+      "title": "Boss Woman - Part I",
+      "titleNative": "老細嘅女人",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 90.67,
+      "key": "D major",
+      "duration": 189.76,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-boss-woman-v1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-boss-woman-v1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-boss-woman-v1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-boss-woman-v1.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 58,
+        "twoHand": 63,
+        "speed": 71,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 154,
+        "2": 345,
+        "3": 403,
+        "4": 517,
+        "5": 750
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-my-leftover-woman-beijing-version",
+      "title": "My leftover woman (Beijing Version)",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 93.96,
+      "key": "G minor",
+      "duration": 196.22,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-my-leftover-woman-beijing-version.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-my-leftover-woman-beijing-version.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-my-leftover-woman-beijing-version.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-my-leftover-woman-beijing-version.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 68,
+        "twoHand": 75,
+        "speed": 74,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 168,
+        "2": 380,
+        "3": 363,
+        "4": 498,
+        "5": 702
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-boss-woman-v2",
+      "title": "Boss Woman - Part II",
+      "titleNative": "老細嘅女人",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 143.55,
+      "key": "Eb minor",
+      "duration": 196.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-boss-woman-v2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-boss-woman-v2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-boss-woman-v2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-boss-woman-v2.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 65,
+        "twoHand": 72,
+        "speed": 98,
+        "expression": 70
+      },
+      "noteCounts": {
+        "1": 254,
+        "2": 585,
+        "3": 510,
+        "4": 683,
+        "5": 974
+      },
+      "starCost": 12,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-youxi-rensheng-life-in-games",
+      "title": "Youxi Rensheng - Life in Games",
+      "titleNative": "游戏人生",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 139.67,
+      "key": "Eb minor",
+      "duration": 118.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-youxi-rensheng-life-in-games.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-youxi-rensheng-life-in-games.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-youxi-rensheng-life-in-games.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-youxi-rensheng-life-in-games.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 66,
+        "twoHand": 73,
+        "speed": 98,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 154,
+        "2": 335,
+        "3": 293,
+        "4": 397,
+        "5": 561
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-hope-is-my-starlight",
+      "title": "Hope is My Starlight",
+      "titleNative": "希望是我的星光",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 105.47,
+      "key": "F# minor",
+      "duration": 217.02,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-hope-is-my-starlight.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-hope-is-my-starlight.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-hope-is-my-starlight.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-hope-is-my-starlight.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 60,
+        "twoHand": 64,
+        "speed": 79,
+        "expression": 71
+      },
+      "noteCounts": {
+        "1": 206,
+        "2": 470,
+        "3": 425,
+        "4": 584,
+        "5": 823
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-love-is-my-faith-v1",
+      "title": "Love is My Faith",
+      "titleNative": "爱是我的信仰",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 114.84,
+      "key": "G minor",
+      "duration": 168.23,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-love-is-my-faith-v1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-love-is-my-faith-v1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-love-is-my-faith-v1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-love-is-my-faith-v1.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 58,
+        "twoHand": 64,
+        "speed": 86,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 178,
+        "2": 395,
+        "3": 354,
+        "4": 478,
+        "5": 679
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-memory-is-my-home",
+      "title": "Memory is My Home",
+      "titleNative": "回忆是我的归宿",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 139.67,
+      "key": "E minor",
+      "duration": 239.42,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-memory-is-my-home.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-memory-is-my-home.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-memory-is-my-home.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-memory-is-my-home.jpg",
+      "radar": {
+        "melody": 98,
+        "chords": 65,
+        "twoHand": 69,
+        "speed": 98,
+        "expression": 74
+      },
+      "noteCounts": {
+        "1": 302,
+        "2": 694,
+        "3": 526,
+        "4": 773,
+        "5": 1052
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    },
+    {
+      "id": "zh-scaredy-cat",
+      "title": "Scaredy Cat",
+      "titleNative": "胆小鬼",
+      "artist": "Shiosaki Song Library",
+      "album": "Chinese",
+      "bpm": 139.67,
+      "key": "C major",
+      "duration": 197.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/zh-scaredy-cat.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/zh-scaredy-cat.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/zh-scaredy-cat.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-scaredy-cat.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 71,
+        "twoHand": 79,
+        "speed": 98,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 244,
+        "2": 560,
+        "3": 514,
+        "4": 705,
+        "5": 991
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    }
+  ]
+}

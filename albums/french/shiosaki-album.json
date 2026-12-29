@@ -1,0 +1,620 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "french",
+  "title": "French",
+  "emoji": "🎻",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "20 French & Quebecois chansons with complete synced French & English translations",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-racines-sous-la-neige.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "french",
+    "chanson",
+    "quebec",
+    "lyrics",
+    "piano"
+  ],
+  "trackCount": 20,
+  "tracks": [
+    {
+      "id": "fr-racines-sous-la-neige",
+      "title": "Racines Sous la Neige",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 60.09,
+      "key": "F# minor",
+      "duration": 163.64,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-racines-sous-la-neige.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-racines-sous-la-neige.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-racines-sous-la-neige.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-racines-sous-la-neige.jpg",
+      "radar": {
+        "melody": 62,
+        "chords": 51,
+        "twoHand": 55,
+        "speed": 44,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 139,
+        "2": 181,
+        "3": 386,
+        "4": 565,
+        "5": 616
+      },
+      "starCost": 3,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-le-sang-de-demain-tomorrow-s-blood-v1",
+      "title": "Le Sang de Demain (Tomorrow's Blood) - Part I",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 77.13,
+      "key": "C major",
+      "duration": 185.12,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-le-sang-de-demain-tomorrow-s-blood-v1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-le-sang-de-demain-tomorrow-s-blood-v1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-le-sang-de-demain-tomorrow-s-blood-v1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-le-sang-de-demain-tomorrow-s-blood-v1.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 57,
+        "twoHand": 58,
+        "speed": 57,
+        "expression": 81
+      },
+      "noteCounts": {
+        "1": 153,
+        "2": 251,
+        "3": 462,
+        "4": 734,
+        "5": 861
+      },
+      "starCost": 4,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-mon-ami-mon-sacrifice-1",
+      "title": "Mon Ami, Mon Sacrifice",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 78.31,
+      "key": "Eb minor",
+      "duration": 200.44,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-mon-ami-mon-sacrifice-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-mon-ami-mon-sacrifice-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-mon-ami-mon-sacrifice-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-mon-ami-mon-sacrifice-1.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 63,
+        "twoHand": 67,
+        "speed": 58,
+        "expression": 78
+      },
+      "noteCounts": {
+        "1": 187,
+        "2": 294,
+        "3": 505,
+        "4": 877,
+        "5": 1002
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-condamne-par-le-passe-angry-version",
+      "title": "Condamne par le Passe (Angry Version)",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 95.7,
+      "key": "C minor",
+      "duration": 185.08,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-condamne-par-le-passe-angry-version.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-condamne-par-le-passe-angry-version.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-condamne-par-le-passe-angry-version.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-condamne-par-le-passe-angry-version.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 54,
+        "twoHand": 57,
+        "speed": 78,
+        "expression": 80
+      },
+      "noteCounts": {
+        "1": 202,
+        "2": 309,
+        "3": 615,
+        "4": 928,
+        "5": 1043
+      },
+      "starCost": 6,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-seul-a-la-porte-de-l-eglise",
+      "title": "Seul a la Porte de l'Eglise",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 87.59,
+      "key": "Eb major",
+      "duration": 170.56,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-seul-a-la-porte-de-l-eglise.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-seul-a-la-porte-de-l-eglise.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-seul-a-la-porte-de-l-eglise.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-seul-a-la-porte-de-l-eglise.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 60,
+        "twoHand": 62,
+        "speed": 70,
+        "expression": 83
+      },
+      "noteCounts": {
+        "1": 170,
+        "2": 296,
+        "3": 522,
+        "4": 790,
+        "5": 1004
+      },
+      "starCost": 6,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-attendre-et-esperer",
+      "title": "Attendre et Esperer",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 99.38,
+      "key": "F major",
+      "duration": 185.52,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-attendre-et-esperer.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-attendre-et-esperer.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-attendre-et-esperer.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-attendre-et-esperer.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 79,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 212,
+        "2": 303,
+        "3": 590,
+        "4": 933,
+        "5": 1033
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-racines-en-exil",
+      "title": "Racines en Exil",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 87.59,
+      "key": "Ab minor",
+      "duration": 165.64,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-racines-en-exil.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-racines-en-exil.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-racines-en-exil.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-racines-en-exil.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 60,
+        "twoHand": 63,
+        "speed": 71,
+        "expression": 81
+      },
+      "noteCounts": {
+        "1": 191,
+        "2": 289,
+        "3": 519,
+        "4": 827,
+        "5": 979
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-le-poids-des-ombres-1",
+      "title": "Le Poids des Ombres",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 99.38,
+      "key": "C# minor",
+      "duration": 176.72,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-le-poids-des-ombres-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-le-poids-des-ombres-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-le-poids-des-ombres-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-le-poids-des-ombres-1.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 52,
+        "twoHand": 56,
+        "speed": 83,
+        "expression": 73
+      },
+      "noteCounts": {
+        "1": 222,
+        "2": 310,
+        "3": 625,
+        "4": 964,
+        "5": 1058
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-le-sang-de-demain-tomorrow-s-blood-v2",
+      "title": "Le Sang de Demain (Tomorrow's Blood) - Part II",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 90.67,
+      "key": "A major",
+      "duration": 169.44,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-le-sang-de-demain-tomorrow-s-blood-v2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-le-sang-de-demain-tomorrow-s-blood-v2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-le-sang-de-demain-tomorrow-s-blood-v2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-le-sang-de-demain-tomorrow-s-blood-v2.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 60,
+        "twoHand": 63,
+        "speed": 73,
+        "expression": 79
+      },
+      "noteCounts": {
+        "1": 177,
+        "2": 299,
+        "3": 534,
+        "4": 867,
+        "5": 1011
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-le-vieux-decolle",
+      "title": "Le Vieux Decolle",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 97.51,
+      "key": "Ab major",
+      "duration": 194.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-le-vieux-decolle.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-le-vieux-decolle.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-le-vieux-decolle.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-le-vieux-decolle.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 59,
+        "twoHand": 62,
+        "speed": 77,
+        "expression": 70
+      },
+      "noteCounts": {
+        "1": 222,
+        "2": 335,
+        "3": 607,
+        "4": 1022,
+        "5": 1138
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-terre-sans-espoir",
+      "title": "Terre sans espoir",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 103.36,
+      "key": "E minor",
+      "duration": 152.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-terre-sans-espoir.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-terre-sans-espoir.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-terre-sans-espoir.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-terre-sans-espoir.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 54,
+        "twoHand": 57,
+        "speed": 86,
+        "expression": 73
+      },
+      "noteCounts": {
+        "1": 192,
+        "2": 279,
+        "3": 546,
+        "4": 848,
+        "5": 943
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-pour-les-notes-pas-pour-l-histoire",
+      "title": "Pour les Notes, Pas Pour l'Histoire",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 97.51,
+      "key": "B minor",
+      "duration": 175.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-pour-les-notes-pas-pour-l-histoire.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-pour-les-notes-pas-pour-l-histoire.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-pour-les-notes-pas-pour-l-histoire.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-pour-les-notes-pas-pour-l-histoire.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 60,
+        "twoHand": 62,
+        "speed": 78,
+        "expression": 86
+      },
+      "noteCounts": {
+        "1": 191,
+        "2": 318,
+        "3": 556,
+        "4": 844,
+        "5": 1054
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-loin-de-chez-nous",
+      "title": "Loin de chez nous",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 95.7,
+      "key": "D minor",
+      "duration": 226.16,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-loin-de-chez-nous.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-loin-de-chez-nous.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-loin-de-chez-nous.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-loin-de-chez-nous.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 64,
+        "twoHand": 66,
+        "speed": 75,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 263,
+        "2": 405,
+        "3": 673,
+        "4": 1188,
+        "5": 1367
+      },
+      "starCost": 11,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-reve-d-independance",
+      "title": "Reve d'independance",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 99.38,
+      "key": "F minor",
+      "duration": 195.36,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-reve-d-independance.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-reve-d-independance.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-reve-d-independance.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-reve-d-independance.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 62,
+        "twoHand": 65,
+        "speed": 79,
+        "expression": 74
+      },
+      "noteCounts": {
+        "1": 196,
+        "2": 345,
+        "3": 606,
+        "4": 947,
+        "5": 1170
+      },
+      "starCost": 12,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-condamne-par-le-passe-1",
+      "title": "Condamne par le Passe",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 107.67,
+      "key": "A minor",
+      "duration": 160.52,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-condamne-par-le-passe-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-condamne-par-le-passe-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-condamne-par-le-passe-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-condamne-par-le-passe-1.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 54,
+        "twoHand": 57,
+        "speed": 94,
+        "expression": 81
+      },
+      "noteCounts": {
+        "1": 190,
+        "2": 332,
+        "3": 655,
+        "4": 966,
+        "5": 1132
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-dernier-souvenir",
+      "title": "Dernier Souvenir",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 109.96,
+      "key": "F minor",
+      "duration": 199.92,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-dernier-souvenir.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-dernier-souvenir.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-dernier-souvenir.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-dernier-souvenir.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 60,
+        "twoHand": 63,
+        "speed": 88,
+        "expression": 76
+      },
+      "noteCounts": {
+        "1": 255,
+        "2": 369,
+        "3": 658,
+        "4": 1121,
+        "5": 1254
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-l-etranger-dans-notre-ville",
+      "title": "L'Etranger dans Notre Ville",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 123.05,
+      "key": "E minor",
+      "duration": 210.72,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-l-etranger-dans-notre-ville.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-l-etranger-dans-notre-ville.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-l-etranger-dans-notre-ville.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-l-etranger-dans-notre-ville.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 54,
+        "twoHand": 57,
+        "speed": 98,
+        "expression": 76
+      },
+      "noteCounts": {
+        "1": 300,
+        "2": 433,
+        "3": 856,
+        "4": 1332,
+        "5": 1463
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-observations-d-un-extraterrestre",
+      "title": "Observations d'un Extraterrestre",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 107.67,
+      "key": "C major",
+      "duration": 181.82,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-observations-d-un-extraterrestre.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-observations-d-un-extraterrestre.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-observations-d-un-extraterrestre.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-observations-d-un-extraterrestre.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 63,
+        "twoHand": 66,
+        "speed": 87,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 192,
+        "2": 353,
+        "3": 605,
+        "4": 960,
+        "5": 1202
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-la-route-perdue",
+      "title": "La route perdue",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 132.51,
+      "key": "Eb minor",
+      "duration": 235.2,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-la-route-perdue.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-la-route-perdue.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-la-route-perdue.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-la-route-perdue.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 62,
+        "twoHand": 62,
+        "speed": 98,
+        "expression": 83
+      },
+      "noteCounts": {
+        "1": 289,
+        "2": 547,
+        "3": 900,
+        "4": 1499,
+        "5": 1886
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    },
+    {
+      "id": "fr-chaque-decennie-chaque-mot-perdu",
+      "title": "Chaque Decennie, Chaque Mot Perdu",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "French",
+      "bpm": 126.05,
+      "key": "F minor",
+      "duration": 214.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/fr-chaque-decennie-chaque-mot-perdu.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/fr-chaque-decennie-chaque-mot-perdu.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/fr-chaque-decennie-chaque-mot-perdu.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-chaque-decennie-chaque-mot-perdu.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 62,
+        "twoHand": 65,
+        "speed": 98,
+        "expression": 87
+      },
+      "noteCounts": {
+        "1": 242,
+        "2": 459,
+        "3": 798,
+        "4": 1215,
+        "5": 1558
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    }
+  ]
+}

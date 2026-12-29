@@ -1,0 +1,320 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "arabic",
+  "title": "Arabic",
+  "emoji": "🌙",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "10 Arabic melodic songs with synced Arabic, transliteration & English translations",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-nidaa-al-wahda.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "arabic",
+    "world",
+    "melodic",
+    "lyrics",
+    "piano"
+  ],
+  "trackCount": 10,
+  "tracks": [
+    {
+      "id": "ar-nidaa-al-wahda",
+      "title": "Nidaa' Al-Wahda",
+      "titleNative": "نداء الوحدة",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 69.84,
+      "key": "C major",
+      "duration": 139.08,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-nidaa-al-wahda.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-nidaa-al-wahda.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-nidaa-al-wahda.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-nidaa-al-wahda.jpg",
+      "radar": {
+        "melody": 66,
+        "chords": 50,
+        "twoHand": 54,
+        "speed": 54,
+        "expression": 71
+      },
+      "noteCounts": {
+        "1": 136,
+        "2": 179,
+        "3": 382,
+        "4": 557,
+        "5": 598
+      },
+      "starCost": 3,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-ru-yat-ad-damar-2",
+      "title": "Ru'yat Ad-Damar",
+      "titleNative": "رؤية الدمار",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 84.72,
+      "key": "C# major",
+      "duration": 219.96,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-ru-yat-ad-damar-2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-ru-yat-ad-damar-2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-ru-yat-ad-damar-2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-ru-yat-ad-damar-2.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 60,
+        "twoHand": 63,
+        "speed": 66,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 232,
+        "2": 358,
+        "3": 631,
+        "4": 1057,
+        "5": 1222
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-uyoon-al-iman-eyes-of-faith-2",
+      "title": "'Uyoon al-Iman - Eyes of Faith",
+      "titleNative": "عيون الإيمان",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 97.51,
+      "key": "D minor",
+      "duration": 202.64,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-uyoon-al-iman-eyes-of-faith-2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-uyoon-al-iman-eyes-of-faith-2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-uyoon-al-iman-eyes-of-faith-2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-uyoon-al-iman-eyes-of-faith-2.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 53,
+        "twoHand": 58,
+        "speed": 77,
+        "expression": 69
+      },
+      "noteCounts": {
+        "1": 237,
+        "2": 320,
+        "3": 622,
+        "4": 992,
+        "5": 1074
+      },
+      "starCost": 6,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-angel-of-death-1",
+      "title": "Angel of Death",
+      "titleNative": "ملك الموت",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 92.28,
+      "key": "F# major",
+      "duration": 215.16,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-angel-of-death-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-angel-of-death-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-angel-of-death-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-angel-of-death-1.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 58,
+        "twoHand": 61,
+        "speed": 75,
+        "expression": 81
+      },
+      "noteCounts": {
+        "1": 236,
+        "2": 369,
+        "3": 687,
+        "4": 1077,
+        "5": 1243
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-nahnu-man-samad-4",
+      "title": "Nahnu Man Samad",
+      "titleNative": "نحن من صمد",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 99.38,
+      "key": "F major",
+      "duration": 114.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-nahnu-man-samad-4.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-nahnu-man-samad-4.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-nahnu-man-samad-4.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-nahnu-man-samad-4.jpg",
+      "radar": {
+        "melody": 70,
+        "chords": 55,
+        "twoHand": 58,
+        "speed": 82,
+        "expression": 74
+      },
+      "noteCounts": {
+        "1": 130,
+        "2": 203,
+        "3": 392,
+        "4": 603,
+        "5": 683
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-aamaam-arsh-allah-1",
+      "title": "Aamaam Arsh Allah",
+      "titleNative": "أمام عرش الله",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 105.47,
+      "key": "C major",
+      "duration": 129.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-aamaam-arsh-allah-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-aamaam-arsh-allah-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-aamaam-arsh-allah-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-aamaam-arsh-allah-1.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 57,
+        "twoHand": 61,
+        "speed": 88,
+        "expression": 66
+      },
+      "noteCounts": {
+        "1": 196,
+        "2": 255,
+        "3": 463,
+        "4": 814,
+        "5": 868
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-du-a-fi-maydan-al-qital",
+      "title": "Du'a Fi Maydan Al-Qital",
+      "titleNative": "دعاء في ميدان القتال",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 107.67,
+      "key": "Ab major",
+      "duration": 179.36,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-du-a-fi-maydan-al-qital.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-du-a-fi-maydan-al-qital.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-du-a-fi-maydan-al-qital.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-du-a-fi-maydan-al-qital.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 92,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 254,
+        "2": 366,
+        "3": 691,
+        "4": 1085,
+        "5": 1239
+      },
+      "starCost": 13,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-as-sabireen-the-patient-ones",
+      "title": "as-Sabireen The Patient Ones",
+      "titleNative": "الصابرين",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 112.35,
+      "key": "C major",
+      "duration": 121.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-as-sabireen-the-patient-ones.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-as-sabireen-the-patient-ones.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-as-sabireen-the-patient-ones.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-as-sabireen-the-patient-ones.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 66,
+        "twoHand": 69,
+        "speed": 87,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 177,
+        "2": 229,
+        "3": 369,
+        "4": 728,
+        "5": 781
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-now-that-nobody-wants-me",
+      "title": "Now That Nobody Wants Me",
+      "titleNative": "الآن بعدما لم يعد أحد يريدني",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 129.2,
+      "key": "B minor",
+      "duration": 141.52,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-now-that-nobody-wants-me.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-now-that-nobody-wants-me.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-now-that-nobody-wants-me.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-now-that-nobody-wants-me.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 60,
+        "twoHand": 62,
+        "speed": 98,
+        "expression": 89
+      },
+      "noteCounts": {
+        "1": 222,
+        "2": 349,
+        "3": 602,
+        "4": 941,
+        "5": 1153
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    },
+    {
+      "id": "ar-anta-ar-rahman",
+      "title": "Anta Ar-Rahman",
+      "titleNative": "أنت الرحمن",
+      "artist": "Shiosaki Song Library",
+      "album": "Arabic",
+      "bpm": 123.05,
+      "key": "F# minor",
+      "duration": 224.28,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/ar-anta-ar-rahman.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/ar-anta-ar-rahman.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/ar-anta-ar-rahman.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-anta-ar-rahman.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 61,
+        "twoHand": 63,
+        "speed": 98,
+        "expression": 79
+      },
+      "noteCounts": {
+        "1": 320,
+        "2": 493,
+        "3": 858,
+        "4": 1423,
+        "5": 1682
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    }
+  ]
+}

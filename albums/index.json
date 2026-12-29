@@ -1,0 +1,246 @@
+{
+  "vault": "carlosfalai/shiosaki-song-vault",
+  "version": 1,
+  "totalAlbums": 14,
+  "totalTracks": 172,
+  "albums": [
+    {
+      "id": "shiosaki-pet",
+      "title": "Shiosaki Pet",
+      "emoji": "🐾",
+      "artist": "Shiosaki Pet Studio",
+      "description": "40 original Shiosaki Pet & General Veterinary town, pet skirmish, harbor & sanctuary tracks",
+      "trackCount": 40,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/theme_kuroda_at_home.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/shiosaki-pet/shiosaki-album.json",
+      "tags": [
+        "shiosaki pet",
+        "ost",
+        "piano",
+        "harbor",
+        "game"
+      ]
+    },
+    {
+      "id": "shiosaki-operas",
+      "title": "Shiosaki Operas",
+      "emoji": "🎭",
+      "artist": "Shiosaki Grand Opera Ensemble",
+      "description": "6 symphonic opera boss arias in Japanese, Italian & German from the Greater Shiosaki saga",
+      "trackCount": 6,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_elder_mochi_snow.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/shiosaki-operas/shiosaki-album.json",
+      "tags": [
+        "opera",
+        "symphonic",
+        "boss",
+        "shiosaki",
+        "piano"
+      ]
+    },
+    {
+      "id": "christmas-classics",
+      "title": "Christmas Classics",
+      "emoji": "🎄",
+      "artist": "Shiosaki Holiday Ensemble",
+      "description": "8 famous public-domain holiday classics with Yamaha C5 piano & 5-tier LUMI charts",
+      "trackCount": 8,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/xmas-jingle-bells.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/christmas-classics/shiosaki-album.json",
+      "tags": [
+        "christmas",
+        "holiday",
+        "piano",
+        "classic",
+        "beginner"
+      ]
+    },
+    {
+      "id": "chinese",
+      "title": "Chinese",
+      "emoji": "🏮",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "15 Mandarin songs with synced Hanzi, Pinyin & English lyrics and Song-Chords LUMI tabs",
+      "trackCount": 15,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/zh-my-leftover-woman.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/chinese/shiosaki-album.json",
+      "tags": [
+        "chinese",
+        "mandarin",
+        "cpop",
+        "lyrics",
+        "piano"
+      ]
+    },
+    {
+      "id": "salsa",
+      "title": "Salsa",
+      "emoji": "🎺",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "15 vibrant Spanish salsa & neighborhood stories with synced Spanish & English lyrics",
+      "trackCount": 15,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/salsa-el-caramelo-de-la-esquina-mas-que-un-dulce-mastered.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/salsa/shiosaki-album.json",
+      "tags": [
+        "salsa",
+        "spanish",
+        "latin",
+        "rhythm",
+        "piano"
+      ]
+    },
+    {
+      "id": "french",
+      "title": "French",
+      "emoji": "🎻",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "20 French & Quebecois chansons with complete synced French & English translations",
+      "trackCount": 20,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/fr-racines-sous-la-neige.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/french/shiosaki-album.json",
+      "tags": [
+        "french",
+        "chanson",
+        "quebec",
+        "lyrics",
+        "piano"
+      ]
+    },
+    {
+      "id": "japanese",
+      "title": "Japanese",
+      "emoji": "🌸",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "14 Japanese anime-cinema ballads & city rock tracks with Kanji, Romaji & English lyrics",
+      "trackCount": 14,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-tetsu-to-hyo-iron-and-votes.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/japanese/shiosaki-album.json",
+      "tags": [
+        "japanese",
+        "anime",
+        "jpop",
+        "romaji",
+        "piano"
+      ]
+    },
+    {
+      "id": "shiosaki-baladeur",
+      "title": "Shiosaki Baladeur",
+      "emoji": "📼",
+      "artist": "Minato Sound Harbor Artists",
+      "description": "10 cozy coastal cassette & city-pop tracks from Shiosaki Harbor's Minato Sound",
+      "trackCount": 10,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/track_03_miki_last_ferry_north.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/shiosaki-baladeur/shiosaki-album.json",
+      "tags": [
+        "cassette",
+        "citypop",
+        "harbor",
+        "shiosaki",
+        "piano"
+      ]
+    },
+    {
+      "id": "arabic",
+      "title": "Arabic",
+      "emoji": "🌙",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "10 Arabic melodic songs with synced Arabic, transliteration & English translations",
+      "trackCount": 10,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/ar-nidaa-al-wahda.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/arabic/shiosaki-album.json",
+      "tags": [
+        "arabic",
+        "world",
+        "melodic",
+        "lyrics",
+        "piano"
+      ]
+    },
+    {
+      "id": "hindi-and-sanskrit",
+      "title": "Hindi and Sanskrit",
+      "emoji": "🪷",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "14 Hindi & Sanskrit devotional and cinematic songs with synced transliteration & English",
+      "trackCount": 14,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-benaam-pardesi.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/hindi-and-sanskrit/shiosaki-album.json",
+      "tags": [
+        "hindi",
+        "sanskrit",
+        "devotional",
+        "lyrics",
+        "piano"
+      ]
+    },
+    {
+      "id": "english-and-other",
+      "title": "English and other",
+      "emoji": "🎹",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "6 reflective cross-language songs with synced lyrics and 5-tier piano arrangements",
+      "trackCount": 6,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/en-lost.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/english-and-other/shiosaki-album.json",
+      "tags": [
+        "english",
+        "indie",
+        "ballad",
+        "piano",
+        "lyrics"
+      ]
+    },
+    {
+      "id": "mercy-97-3",
+      "title": "MERCY 97.3",
+      "emoji": "📻",
+      "artist": "MERCY 97.3 FM",
+      "description": "8 high-energy late-night radio bangers with groove-locked LUMI keyboard charts",
+      "trackCount": 8,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/46-tuesday-slide.full.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/mercy-97-3/shiosaki-album.json",
+      "tags": [
+        "radio",
+        "hiphop",
+        "beats",
+        "groove",
+        "piano"
+      ]
+    },
+    {
+      "id": "yiddish",
+      "title": "Yiddish",
+      "emoji": "🕯️",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "5 soulful Yiddish songs with synced Yiddish, transliteration & English translations",
+      "trackCount": 5,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/yi-to-walk-without-a-soul.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/yiddish/shiosaki-album.json",
+      "tags": [
+        "yiddish",
+        "folk",
+        "soul",
+        "lyrics",
+        "piano"
+      ]
+    },
+    {
+      "id": "syriac",
+      "title": "Syriac",
+      "emoji": "✨",
+      "artist": "Shiosaki Multilingual Studio",
+      "description": "Sacred Syriac hymn arrangement with synced transliteration & English translation",
+      "trackCount": 1,
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/syr-hezuta-d-luta-vision-of-the-cross.jpg",
+      "manifestUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/albums/syriac/shiosaki-album.json",
+      "tags": [
+        "syriac",
+        "sacred",
+        "hymn",
+        "lyrics",
+        "piano"
+      ]
+    }
+  ]
+}

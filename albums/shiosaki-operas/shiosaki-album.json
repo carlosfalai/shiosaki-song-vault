@@ -1,0 +1,206 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "shiosaki-operas",
+  "title": "Shiosaki Operas",
+  "emoji": "🎭",
+  "artist": "Shiosaki Grand Opera Ensemble",
+  "description": "6 symphonic opera boss arias in Japanese, Italian & German from the Greater Shiosaki saga",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_elder_mochi_snow.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "opera",
+    "symphonic",
+    "boss",
+    "shiosaki",
+    "piano"
+  ],
+  "trackCount": 6,
+  "tracks": [
+    {
+      "id": "opera_elder_mochi_snow",
+      "title": "Four Seconds in the Snow (Elder Mochi's Requiem — Japanese · Ethereal Boy Soprano / Countertenor)",
+      "titleNative": "",
+      "artist": "Japanese · Ethereal Boy Soprano / Countertenor",
+      "album": "Shiosaki Operas",
+      "bpm": 66.0,
+      "key": "C minor",
+      "duration": 203.2,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/opera_elder_mochi_snow.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/opera_elder_mochi_snow.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_elder_mochi_snow.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 57,
+        "twoHand": 58,
+        "speed": 46,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 183,
+        "2": 247,
+        "3": 452,
+        "4": 755,
+        "5": 843
+      },
+      "starCost": 0,
+      "isOperaBoss": true,
+      "ostCategory": "symphonic_audio_opera"
+    },
+    {
+      "id": "opera_burning_pier2",
+      "title": "Ashes of Pier 2 (Grandfather Ki's Oath — Italian · Deep Male Baritone)",
+      "titleNative": "",
+      "artist": "Italian · Deep Male Baritone",
+      "album": "Shiosaki Operas",
+      "bpm": 76.0,
+      "key": "D minor",
+      "duration": 221.72,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/opera_burning_pier2.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/opera_burning_pier2.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_burning_pier2.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 60,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 233,
+        "2": 317,
+        "3": 632,
+        "4": 1002,
+        "5": 1066
+      },
+      "starCost": 0,
+      "isOperaBoss": true,
+      "ostCategory": "symphonic_audio_opera"
+    },
+    {
+      "id": "opera_sovereign_storm",
+      "title": "Sovereign Storm: Pay First, Bleed Forever (German · Blazing Heroic Male Tenor)",
+      "titleNative": "",
+      "artist": "German · Blazing Heroic Male Tenor",
+      "album": "Shiosaki Operas",
+      "bpm": 136.0,
+      "key": "E minor",
+      "duration": 225.23,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/opera_sovereign_storm.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/opera_sovereign_storm.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_sovereign_storm.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 50,
+        "twoHand": 54,
+        "speed": 98,
+        "expression": 60
+      },
+      "noteCounts": {
+        "1": 477,
+        "2": 614,
+        "3": 1325,
+        "4": 1924,
+        "5": 2048
+      },
+      "starCost": 25,
+      "isOperaBoss": true,
+      "ostCategory": "symphonic_audio_opera"
+    },
+    {
+      "id": "opera_nunosaki_final",
+      "title": "The Open Table on Thin Ice (Italian · Mezzo-Soprano & Heroic Tenor Duet)",
+      "titleNative": "",
+      "artist": "Italian · Mezzo-Soprano & Heroic Tenor Duet",
+      "album": "Shiosaki Operas",
+      "bpm": 128.0,
+      "key": "B minor",
+      "duration": 183.15,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/opera_nunosaki_final.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/opera_nunosaki_final.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_nunosaki_final.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 59,
+        "speed": 98,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 346,
+        "2": 457,
+        "3": 833,
+        "4": 1417,
+        "5": 1535
+      },
+      "starCost": 25,
+      "isOperaBoss": true,
+      "ostCategory": "symphonic_audio_opera"
+    },
+    {
+      "id": "opera_sixth_lock_abyss",
+      "title": "The Sixth Lock: Crown Well of Inusiki (German · Cavernous Basso Profundo & All-Male Bass Choir)",
+      "titleNative": "",
+      "artist": "German · Cavernous Basso Profundo & All-Male Bass Choir",
+      "album": "Shiosaki Operas",
+      "bpm": 118.0,
+      "key": "C# minor",
+      "duration": 216.34,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/opera_sixth_lock_abyss.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/opera_sixth_lock_abyss.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_sixth_lock_abyss.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 57,
+        "twoHand": 60,
+        "speed": 98,
+        "expression": 63
+      },
+      "noteCounts": {
+        "1": 380,
+        "2": 513,
+        "3": 962,
+        "4": 1618,
+        "5": 1733
+      },
+      "starCost": 25,
+      "isOperaBoss": true,
+      "ostCategory": "symphonic_audio_opera"
+    },
+    {
+      "id": "opera_hyakki_cathedral",
+      "title": "Cathedral of One Hundred Lanterns (Japanese · Fierce Deep Dramatic Contralto + Tsugaru Shamisen)",
+      "titleNative": "",
+      "artist": "Japanese · Fierce Deep Dramatic Contralto + Tsugaru Shamisen",
+      "album": "Shiosaki Operas",
+      "bpm": 132.0,
+      "key": "D minor",
+      "duration": 260.09,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/opera_hyakki_cathedral.mp3",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/opera_hyakki_cathedral.json",
+      "lyricsUrl": "",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/opera_hyakki_cathedral.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 57,
+        "twoHand": 61,
+        "speed": 98,
+        "expression": 62
+      },
+      "noteCounts": {
+        "1": 521,
+        "2": 669,
+        "3": 1253,
+        "4": 2103,
+        "5": 2232
+      },
+      "starCost": 25,
+      "isOperaBoss": true,
+      "ostCategory": "symphonic_audio_opera"
+    }
+  ]
+}

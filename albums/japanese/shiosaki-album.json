@@ -1,0 +1,440 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "japanese",
+  "title": "Japanese",
+  "emoji": "🌸",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "14 Japanese anime-cinema ballads & city rock tracks with Kanji, Romaji & English lyrics",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-tetsu-to-hyo-iron-and-votes.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "japanese",
+    "anime",
+    "jpop",
+    "romaji",
+    "piano"
+  ],
+  "trackCount": 14,
+  "tracks": [
+    {
+      "id": "jp-tetsu-to-hyo-iron-and-votes",
+      "title": "Tetsu to Hyo - Iron and Votes",
+      "titleNative": "鉄と票",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 83.36,
+      "key": "F# minor",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-tetsu-to-hyo-iron-and-votes.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-tetsu-to-hyo-iron-and-votes.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-tetsu-to-hyo-iron-and-votes.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-tetsu-to-hyo-iron-and-votes.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 65,
+        "twoHand": 67,
+        "speed": 60,
+        "expression": 69
+      },
+      "noteCounts": {
+        "1": 250,
+        "2": 338,
+        "3": 567,
+        "4": 1051,
+        "5": 1148
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-toku-no-kimi-e-to-you-far-away",
+      "title": "Toku no Kimi e - To You, Far Away",
+      "titleNative": "遠くの君へ",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 92.29,
+      "key": "E major",
+      "duration": 144.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-toku-no-kimi-e-to-you-far-away.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-toku-no-kimi-e-to-you-far-away.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-toku-no-kimi-e-to-you-far-away.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-toku-no-kimi-e-to-you-far-away.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 58,
+        "twoHand": 61,
+        "speed": 76,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 155,
+        "2": 263,
+        "3": 483,
+        "4": 722,
+        "5": 887
+      },
+      "starCost": 8,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-kimi-ga-sekai-no-chushin-you-are-the-world-s-center",
+      "title": "Kimi ga Sekai no Chushin - You Are the World's Center",
+      "titleNative": "君が世界の中心",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 103.36,
+      "key": "C minor",
+      "duration": 187.68,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-kimi-ga-sekai-no-chushin-you-are-the-world-s-center.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-kimi-ga-sekai-no-chushin-you-are-the-world-s-center.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-kimi-ga-sekai-no-chushin-you-are-the-world-s-center.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-kimi-ga-sekai-no-chushin-you-are-the-world-s-center.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 55,
+        "twoHand": 57,
+        "speed": 83,
+        "expression": 80
+      },
+      "noteCounts": {
+        "1": 180,
+        "2": 316,
+        "3": 613,
+        "4": 872,
+        "5": 1074
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-ushinawareta-shinjitsu-lost-reality",
+      "title": "Ushinawareta Shinjitsu - Lost Reality",
+      "titleNative": "失われた真実",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 95.7,
+      "key": "G major",
+      "duration": 239.42,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-ushinawareta-shinjitsu-lost-reality.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-ushinawareta-shinjitsu-lost-reality.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-ushinawareta-shinjitsu-lost-reality.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-ushinawareta-shinjitsu-lost-reality.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 56,
+        "twoHand": 59,
+        "speed": 81,
+        "expression": 74
+      },
+      "noteCounts": {
+        "1": 288,
+        "2": 457,
+        "3": 856,
+        "4": 1330,
+        "5": 1555
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-atarashiki-shinko-new-faith",
+      "title": "Atarashiki Shinko - New Faith",
+      "titleNative": "新しき信仰",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 101.33,
+      "key": "C minor",
+      "duration": 193.02,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-atarashiki-shinko-new-faith.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-atarashiki-shinko-new-faith.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-atarashiki-shinko-new-faith.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-atarashiki-shinko-new-faith.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 51,
+        "twoHand": 55,
+        "speed": 88,
+        "expression": 62
+      },
+      "noteCounts": {
+        "1": 283,
+        "2": 362,
+        "3": 749,
+        "4": 1153,
+        "5": 1226
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-kimi-no-kage-your-shadow",
+      "title": "Kimi no Kage - Your Shadow",
+      "titleNative": "君の影",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 99.38,
+      "key": "F minor",
+      "duration": 220.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-kimi-no-kage-your-shadow.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-kimi-no-kage-your-shadow.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-kimi-no-kage-your-shadow.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-kimi-no-kage-your-shadow.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 59,
+        "speed": 82,
+        "expression": 71
+      },
+      "noteCounts": {
+        "1": 275,
+        "2": 396,
+        "3": 762,
+        "4": 1220,
+        "5": 1336
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-shizuka-na-namida-silent-tears",
+      "title": "Shizuka na Namida - Silent Tears",
+      "titleNative": "静かな涙",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 112.35,
+      "key": "Eb major",
+      "duration": 376.83,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-shizuka-na-namida-silent-tears.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-shizuka-na-namida-silent-tears.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-shizuka-na-namida-silent-tears.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-shizuka-na-namida-silent-tears.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 57,
+        "twoHand": 56,
+        "speed": 95,
+        "expression": 75
+      },
+      "noteCounts": {
+        "1": 521,
+        "2": 793,
+        "3": 1431,
+        "4": 2257,
+        "5": 2668
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-toku-temo-even-though-we-re-far",
+      "title": "Toku temo - Even Though We're Far",
+      "titleNative": "遠くても",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 136.0,
+      "key": "A minor",
+      "duration": 209.12,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-toku-temo-even-though-we-re-far.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-toku-temo-even-though-we-re-far.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-toku-temo-even-though-we-re-far.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-toku-temo-even-though-we-re-far.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 54,
+        "twoHand": 59,
+        "speed": 98,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 391,
+        "2": 498,
+        "3": 962,
+        "4": 1561,
+        "5": 1659
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-kokoro-no-naka-no-maigo-lost-inside-boy-version",
+      "title": "Kokoro no Naka no Maigo - Lost Inside Boy Version",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 120.19,
+      "key": "F# minor",
+      "duration": 210.62,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-kokoro-no-naka-no-maigo-lost-inside-boy-version.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-kokoro-no-naka-no-maigo-lost-inside-boy-version.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-kokoro-no-naka-no-maigo-lost-inside-boy-version.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-kokoro-no-naka-no-maigo-lost-inside-boy-version.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 56,
+        "twoHand": 59,
+        "speed": 98,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 383,
+        "2": 506,
+        "3": 965,
+        "4": 1559,
+        "5": 1710
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-kokoro-no-naka-no-maigo-lost-inside-girl-version",
+      "title": "Kokoro no Naka no Maigo - Lost Inside Girl Version",
+      "titleNative": "心の中の迷子",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 139.67,
+      "key": "C major",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-kokoro-no-naka-no-maigo-lost-inside-girl-version.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-kokoro-no-naka-no-maigo-lost-inside-girl-version.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-kokoro-no-naka-no-maigo-lost-inside-girl-version.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-kokoro-no-naka-no-maigo-lost-inside-girl-version.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 56,
+        "twoHand": 59,
+        "speed": 98,
+        "expression": 83
+      },
+      "noteCounts": {
+        "1": 374,
+        "2": 584,
+        "3": 1083,
+        "4": 1678,
+        "5": 1950
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-tsuki-no-kage-wo-otte-chasing-the-moon-s-shadow",
+      "title": "Tsuki no Kage wo Otte - Chasing the Moon's Shadow",
+      "titleNative": "月の影を追って",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 152.0,
+      "key": "F minor",
+      "duration": 333.56,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-tsuki-no-kage-wo-otte-chasing-the-moon-s-shadow.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-tsuki-no-kage-wo-otte-chasing-the-moon-s-shadow.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-tsuki-no-kage-wo-otte-chasing-the-moon-s-shadow.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-tsuki-no-kage-wo-otte-chasing-the-moon-s-shadow.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 59,
+        "speed": 98,
+        "expression": 81
+      },
+      "noteCounts": {
+        "1": 545,
+        "2": 836,
+        "3": 1595,
+        "4": 2458,
+        "5": 2794
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-kage-ni-kieta-faded-into-shadows",
+      "title": "Kage ni Kieta - Faded into Shadows",
+      "titleNative": "影に消えた",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 123.05,
+      "key": "C major",
+      "duration": 213.03,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-kage-ni-kieta-faded-into-shadows.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-kage-ni-kieta-faded-into-shadows.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-kage-ni-kieta-faded-into-shadows.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-kage-ni-kieta-faded-into-shadows.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 61,
+        "twoHand": 64,
+        "speed": 98,
+        "expression": 83
+      },
+      "noteCounts": {
+        "1": 248,
+        "2": 417,
+        "3": 716,
+        "4": 1207,
+        "5": 1397
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-kimi-e-to-tsuzuku-kaze-the-wind-leading-to-you",
+      "title": "Kimi e to Tsuzuku Kaze - The Wind Leading to You",
+      "titleNative": "君へと続く風",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 129.2,
+      "key": "C major",
+      "duration": 216.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-kimi-e-to-tsuzuku-kaze-the-wind-leading-to-you.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-kimi-e-to-tsuzuku-kaze-the-wind-leading-to-you.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-kimi-e-to-tsuzuku-kaze-the-wind-leading-to-you.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-kimi-e-to-tsuzuku-kaze-the-wind-leading-to-you.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 63,
+        "twoHand": 66,
+        "speed": 98,
+        "expression": 64
+      },
+      "noteCounts": {
+        "1": 435,
+        "2": 548,
+        "3": 926,
+        "4": 1693,
+        "5": 1855
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    },
+    {
+      "id": "jp-chinmoku-no-ai-silent-love",
+      "title": "Chinmoku no Ai - Silent Love",
+      "titleNative": "沈黙の愛",
+      "artist": "Shiosaki Song Library",
+      "album": "Japanese",
+      "bpm": 126.05,
+      "key": "C major",
+      "duration": 216.76,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/jp-chinmoku-no-ai-silent-love.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/jp-chinmoku-no-ai-silent-love.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/jp-chinmoku-no-ai-silent-love.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/jp-chinmoku-no-ai-silent-love.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 64,
+        "twoHand": 67,
+        "speed": 98,
+        "expression": 78
+      },
+      "noteCounts": {
+        "1": 319,
+        "2": 508,
+        "3": 829,
+        "4": 1318,
+        "5": 1679
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    }
+  ]
+}

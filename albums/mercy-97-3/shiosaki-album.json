@@ -1,0 +1,260 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "mercy-97-3",
+  "title": "MERCY 97.3",
+  "emoji": "📻",
+  "artist": "MERCY 97.3 FM",
+  "description": "8 high-energy late-night radio bangers with groove-locked LUMI keyboard charts",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/46-tuesday-slide.full.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "radio",
+    "hiphop",
+    "beats",
+    "groove",
+    "piano"
+  ],
+  "trackCount": 8,
+  "tracks": [
+    {
+      "id": "46-tuesday-slide.full",
+      "title": "Tuesday Slide",
+      "titleNative": "",
+      "artist": "MERCY 97.3",
+      "album": "MERCY 97.3",
+      "bpm": 78.31,
+      "key": "Eb major",
+      "duration": 399.72,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/46-tuesday-slide.full.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/46-tuesday-slide.full.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/46-tuesday-slide.full.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/46-tuesday-slide.full.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 57,
+        "twoHand": 60,
+        "speed": 62,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 463,
+        "2": 626,
+        "3": 1176,
+        "4": 1952,
+        "5": 2110
+      },
+      "starCost": 4,
+      "isOperaBoss": false
+    },
+    {
+      "id": "34-get-well-soon.tails",
+      "title": "Get Well Soon",
+      "titleNative": "",
+      "artist": "Kingpin Kase",
+      "album": "MERCY 97.3",
+      "bpm": 93.96,
+      "key": "F major",
+      "duration": 113.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/34-get-well-soon.tails.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/34-get-well-soon.tails.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/34-get-well-soon.tails.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/34-get-well-soon.tails.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 52,
+        "twoHand": 56,
+        "speed": 82,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 145,
+        "2": 213,
+        "3": 429,
+        "4": 663,
+        "5": 720
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "32-tracking-number.tails",
+      "title": "Tracking Number",
+      "titleNative": "",
+      "artist": "Grimm Gutta",
+      "album": "MERCY 97.3",
+      "bpm": 93.96,
+      "key": "Eb major",
+      "duration": 71.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/32-tracking-number.tails.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/32-tracking-number.tails.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/32-tracking-number.tails.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/32-tracking-number.tails.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 59,
+        "twoHand": 62,
+        "speed": 78,
+        "expression": 68
+      },
+      "noteCounts": {
+        "1": 77,
+        "2": 135,
+        "3": 244,
+        "4": 389,
+        "5": 456
+      },
+      "starCost": 9,
+      "isOperaBoss": false
+    },
+    {
+      "id": "13-he-needs-healthcare.full",
+      "title": "He Needs Healthcare",
+      "titleNative": "",
+      "artist": "MERCY 97.3",
+      "album": "MERCY 97.3",
+      "bpm": 93.96,
+      "key": "C minor",
+      "duration": 298.4,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/13-he-needs-healthcare.full.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/13-he-needs-healthcare.full.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/13-he-needs-healthcare.full.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/13-he-needs-healthcare.full.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 62,
+        "twoHand": 65,
+        "speed": 74,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 306,
+        "2": 525,
+        "3": 905,
+        "4": 1495,
+        "5": 1797
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "15-headlights-off.full",
+      "title": "Headlights Off",
+      "titleNative": "",
+      "artist": "MERCY 97.3",
+      "album": "MERCY 97.3",
+      "bpm": 95.7,
+      "key": "Eb major",
+      "duration": 317.56,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/15-headlights-off.full.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/15-headlights-off.full.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/15-headlights-off.full.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/15-headlights-off.full.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 58,
+        "twoHand": 61,
+        "speed": 80,
+        "expression": 62
+      },
+      "noteCounts": {
+        "1": 345,
+        "2": 617,
+        "3": 1115,
+        "4": 1733,
+        "5": 2088
+      },
+      "starCost": 10,
+      "isOperaBoss": false
+    },
+    {
+      "id": "41-drift-sermon.full",
+      "title": "Drift Sermon",
+      "titleNative": "",
+      "artist": "MERCY 97.3",
+      "album": "MERCY 97.3",
+      "bpm": 109.96,
+      "key": "Bb minor",
+      "duration": 407.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/41-drift-sermon.full.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/41-drift-sermon.full.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/41-drift-sermon.full.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/41-drift-sermon.full.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 96,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 572,
+        "2": 845,
+        "3": 1655,
+        "4": 2580,
+        "5": 2845
+      },
+      "starCost": 14,
+      "isOperaBoss": false
+    },
+    {
+      "id": "30-upgrade.heads",
+      "title": "Upgrade",
+      "titleNative": "",
+      "artist": "Big Smoke Tavo",
+      "album": "MERCY 97.3",
+      "bpm": 143.55,
+      "key": "F# minor",
+      "duration": 74.36,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/30-upgrade.heads.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/30-upgrade.heads.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/30-upgrade.heads.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/30-upgrade.heads.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 54,
+        "twoHand": 58,
+        "speed": 98,
+        "expression": 60
+      },
+      "noteCounts": {
+        "1": 157,
+        "2": 204,
+        "3": 397,
+        "4": 647,
+        "5": 683
+      },
+      "starCost": 15,
+      "isOperaBoss": false
+    },
+    {
+      "id": "00-theme-overnight-delivery",
+      "title": "Overnight Delivery (Block War)",
+      "titleNative": "",
+      "artist": "MERCY 97.3",
+      "album": "MERCY 97.3",
+      "bpm": 136.0,
+      "key": "C major",
+      "duration": 109.96,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/00-theme-overnight-delivery.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/00-theme-overnight-delivery.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/00-theme-overnight-delivery.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/00-theme-overnight-delivery.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 61,
+        "twoHand": 64,
+        "speed": 98,
+        "expression": 69
+      },
+      "noteCounts": {
+        "1": 159,
+        "2": 282,
+        "3": 483,
+        "4": 803,
+        "5": 963
+      },
+      "starCost": 0,
+      "isOperaBoss": false
+    }
+  ]
+}

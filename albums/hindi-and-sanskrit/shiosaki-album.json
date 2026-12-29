@@ -1,0 +1,440 @@
+{
+  "format": "shiosaki-keys-album-v1",
+  "id": "hindi-and-sanskrit",
+  "title": "Hindi and Sanskrit",
+  "emoji": "🪷",
+  "artist": "Shiosaki Multilingual Studio",
+  "description": "14 Hindi & Sanskrit devotional and cinematic songs with synced transliteration & English",
+  "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-benaam-pardesi.jpg",
+  "repo": "carlosfalai/shiosaki-song-vault",
+  "tags": [
+    "hindi",
+    "sanskrit",
+    "devotional",
+    "lyrics",
+    "piano"
+  ],
+  "trackCount": 14,
+  "tracks": [
+    {
+      "id": "hi-benaam-pardesi",
+      "title": "Benaam Pardesi",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 86.14,
+      "key": "E minor",
+      "duration": 163.43,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-benaam-pardesi.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-benaam-pardesi.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-benaam-pardesi.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-benaam-pardesi.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 52,
+        "twoHand": 52,
+        "speed": 71,
+        "expression": 66
+      },
+      "noteCounts": {
+        "1": 204,
+        "2": 271,
+        "3": 531,
+        "4": 811,
+        "5": 900
+      },
+      "starCost": 4,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-guru-vandana-reverence-to-the-guru-2",
+      "title": "Guru Vandana - Reverence to the Guru",
+      "titleNative": "गुरु वंदना",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 79.51,
+      "key": "D minor",
+      "duration": 166.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-guru-vandana-reverence-to-the-guru-2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-guru-vandana-reverence-to-the-guru-2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-guru-vandana-reverence-to-the-guru-2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-guru-vandana-reverence-to-the-guru-2.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 58,
+        "twoHand": 62,
+        "speed": 62,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 146,
+        "2": 256,
+        "3": 465,
+        "4": 727,
+        "5": 863
+      },
+      "starCost": 4,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-viraat-swaroop-ke-naam-v-2",
+      "title": "Viraat Swaroop Ke Naam - Part II",
+      "titleNative": "विराट् स्वरूप के नाम",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 90.67,
+      "key": "E minor",
+      "duration": 153.64,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-viraat-swaroop-ke-naam-v-2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-viraat-swaroop-ke-naam-v-2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-viraat-swaroop-ke-naam-v-2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-viraat-swaroop-ke-naam-v-2.jpg",
+      "radar": {
+        "melody": 76,
+        "chords": 50,
+        "twoHand": 54,
+        "speed": 75,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 190,
+        "2": 244,
+        "3": 521,
+        "4": 768,
+        "5": 811
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-travelling-through-space-with-god-towards-vaikunta",
+      "title": "Travelling Through Space With God Towards Vaikunta",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 90.67,
+      "key": "D minor",
+      "duration": 202.04,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-travelling-through-space-with-god-towards-vaikunta.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-travelling-through-space-with-god-towards-vaikunta.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-travelling-through-space-with-god-towards-vaikunta.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-travelling-through-space-with-god-towards-vaikunta.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 54,
+        "twoHand": 57,
+        "speed": 73,
+        "expression": 65
+      },
+      "noteCounts": {
+        "1": 257,
+        "2": 325,
+        "3": 639,
+        "4": 1047,
+        "5": 1112
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-yogeshwar-ki-stuti",
+      "title": "Yogeshwar Ki Stuti",
+      "titleNative": "योगेश्वर की स्तुति",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 90.67,
+      "key": "F minor",
+      "duration": 351.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-yogeshwar-ki-stuti.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-yogeshwar-ki-stuti.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-yogeshwar-ki-stuti.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-yogeshwar-ki-stuti.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 55,
+        "twoHand": 59,
+        "speed": 72,
+        "expression": 72
+      },
+      "noteCounts": {
+        "1": 401,
+        "2": 559,
+        "3": 1087,
+        "4": 1706,
+        "5": 1883
+      },
+      "starCost": 5,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-gurusamyogah-the-meeting-of-the-gurus",
+      "title": "Gurusamyogah The Meeting of the Gurus",
+      "titleNative": "गुरुसंयोगः",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 93.96,
+      "key": "F# minor",
+      "duration": 168.08,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-gurusamyogah-the-meeting-of-the-gurus.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-gurusamyogah-the-meeting-of-the-gurus.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-gurusamyogah-the-meeting-of-the-gurus.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-gurusamyogah-the-meeting-of-the-gurus.jpg",
+      "radar": {
+        "melody": 94,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 75,
+        "expression": 70
+      },
+      "noteCounts": {
+        "1": 210,
+        "2": 288,
+        "3": 531,
+        "4": 888,
+        "5": 983
+      },
+      "starCost": 6,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-deepasya-shanti-peace-of-the-divine-light",
+      "title": "Deepasya Shanti (Peace of the Divine Light)",
+      "titleNative": "",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 83.36,
+      "key": "A major",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-deepasya-shanti-peace-of-the-divine-light.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-deepasya-shanti-peace-of-the-divine-light.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-deepasya-shanti-peace-of-the-divine-light.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-deepasya-shanti-peace-of-the-divine-light.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 66,
+        "twoHand": 69,
+        "speed": 63,
+        "expression": 67
+      },
+      "noteCounts": {
+        "1": 292,
+        "2": 401,
+        "3": 650,
+        "4": 1195,
+        "5": 1360
+      },
+      "starCost": 7,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-viraat-swaroop-darshan",
+      "title": "Viraat Swaroop Darshan",
+      "titleNative": "विराट् स्वरूप दर्शन",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 112.35,
+      "key": "F minor",
+      "duration": 358.84,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-viraat-swaroop-darshan.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-viraat-swaroop-darshan.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-viraat-swaroop-darshan.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-viraat-swaroop-darshan.jpg",
+      "radar": {
+        "melody": 87,
+        "chords": 56,
+        "twoHand": 60,
+        "speed": 98,
+        "expression": 76
+      },
+      "noteCounts": {
+        "1": 511,
+        "2": 812,
+        "3": 1548,
+        "4": 2363,
+        "5": 2757
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-krishna-ka-stavan",
+      "title": "Krishna Ka Stavan",
+      "titleNative": "कृष्ण का स्तवन",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 120.19,
+      "key": "C minor",
+      "duration": 182.6,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-krishna-ka-stavan.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-krishna-ka-stavan.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-krishna-ka-stavan.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-krishna-ka-stavan.jpg",
+      "radar": {
+        "melody": 73,
+        "chords": 57,
+        "twoHand": 60,
+        "speed": 98,
+        "expression": 66
+      },
+      "noteCounts": {
+        "1": 331,
+        "2": 428,
+        "3": 803,
+        "4": 1313,
+        "5": 1444
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-tapo-marge-on-the-path-of-austerity-2",
+      "title": "Tapo Marge - On the Path of Austerity",
+      "titleNative": "तपो मार्गे",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 120.19,
+      "key": "C major",
+      "duration": 142.96,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-tapo-marge-on-the-path-of-austerity-2.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-tapo-marge-on-the-path-of-austerity-2.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-tapo-marge-on-the-path-of-austerity-2.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-tapo-marge-on-the-path-of-austerity-2.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 57,
+        "twoHand": 60,
+        "speed": 98,
+        "expression": 75
+      },
+      "noteCounts": {
+        "1": 188,
+        "2": 296,
+        "3": 547,
+        "4": 877,
+        "5": 1004
+      },
+      "starCost": 16,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-virat-swaroop-darshan",
+      "title": "Virat Swaroop Darshan",
+      "titleNative": "विराट् स्वरूप दर्शन",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 112.35,
+      "key": "F minor",
+      "duration": 240.0,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-virat-swaroop-darshan.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-virat-swaroop-darshan.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-virat-swaroop-darshan.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-virat-swaroop-darshan.jpg",
+      "radar": {
+        "melody": 84,
+        "chords": 59,
+        "twoHand": 63,
+        "speed": 97,
+        "expression": 74
+      },
+      "noteCounts": {
+        "1": 363,
+        "2": 540,
+        "3": 972,
+        "4": 1584,
+        "5": 1825
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-shiva-samvada-dialogue-with-shiva-1",
+      "title": "Shiva Samvada - Dialogue with Shiva",
+      "titleNative": "शिव संवाद",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 126.05,
+      "key": "A major",
+      "duration": 182.16,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-shiva-samvada-dialogue-with-shiva-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-shiva-samvada-dialogue-with-shiva-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-shiva-samvada-dialogue-with-shiva-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-shiva-samvada-dialogue-with-shiva-1.jpg",
+      "radar": {
+        "melody": 80,
+        "chords": 59,
+        "twoHand": 62,
+        "speed": 98,
+        "expression": 71
+      },
+      "noteCounts": {
+        "1": 234,
+        "2": 406,
+        "3": 725,
+        "4": 1147,
+        "5": 1381
+      },
+      "starCost": 17,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-viraat-swaroop-ke-naam",
+      "title": "Viraat Swaroop Ke Naam",
+      "titleNative": "विराट् स्वरूप के नाम",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 132.51,
+      "key": "G minor",
+      "duration": 149.48,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-viraat-swaroop-ke-naam.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-viraat-swaroop-ke-naam.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-viraat-swaroop-ke-naam.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-viraat-swaroop-ke-naam.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 64,
+        "twoHand": 67,
+        "speed": 98,
+        "expression": 77
+      },
+      "noteCounts": {
+        "1": 191,
+        "2": 383,
+        "3": 634,
+        "4": 965,
+        "5": 1302
+      },
+      "starCost": 18,
+      "isOperaBoss": false
+    },
+    {
+      "id": "hi-viraat-swaroop-ke-naam-v-1",
+      "title": "Viraat Swaroop Ke Naam - Part I",
+      "titleNative": "विराट् स्वरूप के नाम",
+      "artist": "Shiosaki Song Library",
+      "album": "Hindi and Sanskrit",
+      "bpm": 132.51,
+      "key": "G minor",
+      "duration": 149.48,
+      "audioUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/audio/hi-viraat-swaroop-ke-naam-v-1.ogg",
+      "chartUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/charts/hi-viraat-swaroop-ke-naam-v-1.json",
+      "lyricsUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/lyrics/hi-viraat-swaroop-ke-naam-v-1.json",
+      "coverUrl": "https://raw.githubusercontent.com/carlosfalai/shiosaki-song-vault/main/library/covers/hi-viraat-swaroop-ke-naam-v-1.jpg",
+      "radar": {
+        "melody": 90,
+        "chords": 67,
+        "twoHand": 70,
+        "speed": 98,
+        "expression": 76
+      },
+      "noteCounts": {
+        "1": 191,
+        "2": 382,
+        "3": 613,
+        "4": 964,
+        "5": 1299
+      },
+      "starCost": 19,
+      "isOperaBoss": false
+    }
+  ]
+}
